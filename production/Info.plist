@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plist version="1.0">
+<dict>
+<key>CFBundleExecutable</key><string>LastStop</string>
+<key>CFBundleIdentifier</key><string>local.laststop.game</string>
+<key>CFBundleIconFile</key><string>LastStop.icns</string>
+<key>CFBundleName</key><string>人生删除事务所</string>
+<key>CFBundleDisplayName</key><string>人生删除事务所 · 到站叫我</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleVersion</key><string>1</string>
+<key>CFBundleShortVersionString</key><string>0.1.0</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSPrincipalClass</key><string>NSApplication</string>
+</dict>
+</plist>
