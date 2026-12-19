@@ -42,3 +42,12 @@ export GODOT="/Applications/Godot.app/Contents/MacOS/Godot"
 - [原画与图标生成记录](docs/image-prompts.md)使用内置 ImageGen。四张剧情图由 Godot 按图集读取。
 - 关键报站、证词与私人录音采用本机系统合成语音临时配音。环境声、敲击、铃音和音乐由 `production/mix.py` 合成。若要面向公众发行，建议替换临时人声并复核素材许可。
 - [原始剧情与关卡大纲](docs/chapter-01.md)包含剧透。实装的调查采用第三人称斜俯视与第一人称混合，拼接和线索配对用点选完成。
+
+## 本机实机画面
+
+| 许照 · 事务所 | 沈砚 · 数据车厢 |
+|---|---|
+| ![事务所](docs/preview/office.png) | ![数据车厢](docs/preview/bus.png) |
+| ![林家旧居](docs/preview/home.png) | ![调查录音](docs/preview/review.png) |
+
+快捷验证命令为 `./tests/verify.sh`。两条路线均应打印 `receipts: 7`，末行应为 `VERIFY failures=0`。
